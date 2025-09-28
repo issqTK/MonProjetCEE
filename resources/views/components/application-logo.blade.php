@@ -1,0 +1,1 @@
+<img src="{{ asset('images/LOGO.png') }}" {{ $attributes->merge(['class' => 'h-14 w-auto']) }} alt="Logo">
