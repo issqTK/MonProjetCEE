@@ -54,7 +54,16 @@
            <!-- Table of Demandes -->
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
-                    <h3 class="text-lg font-semibold mb-4">Liste des demandes reçues</h3>
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-semibold mb-4">Liste des demandes reçues</h3>
+                        
+                        <a href="{{ route('eligibilite.clear') }}">
+                            <x-secondary-button>Tout Effacer</x-secondary-button>
+                        </a>
+
+                        
+                    </div>
+                    
                     <div class="overflow-x-auto">
                         <table class="min-w-full text-sm">
                             <thead class="bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-100">

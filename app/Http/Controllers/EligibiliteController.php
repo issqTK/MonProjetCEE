@@ -64,4 +64,10 @@ class EligibiliteController extends Controller
         
         return view('dashboard', compact('demandes'));
     }
+
+    public function clear()
+    {
+        Eligibilite::truncate(); // deletes all rows
+        return redirect()->back()->with('success', 'Toutes les données ont été supprimées.');
+    }
 }

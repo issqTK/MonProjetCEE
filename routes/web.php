@@ -19,6 +19,7 @@ Route::get('/', function () {
 
 Route::middleware(['auth'])->get('/dashboard', [EligibiliteController::class, 'dashboard'])->name('dashboard');
 Route::middleware(['auth'])->post('/send-mail', [EligibiliteController::class, 'sendMail'])->name('send.mail');
+Route::middleware(['auth'])->get('/eligibilite/clear', [EligibiliteController::class, 'clear'])->name('eligibilite.clear');
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
@@ -29,6 +30,8 @@ Route::middleware('auth')->group(function () {
 Route::post('/eligibilite', [EligibiliteController::class, 'submit'])->name('eligibilite.submit');
 
 Route::view('/thank-you', 'ThankYou')->name('eligibilite.thanks');
+
+
 
 
 
