@@ -6,6 +6,8 @@
 
         <title>{{ config('app.name', 'Laravel') }}</title>
 
+        <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+        
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
@@ -27,57 +29,38 @@
     </head>
     <body class="text-[#1b1b18] flex p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
     
-    <header class="w-full max-w-3xl lg:max-w-4xl mb-6 text-sm not-has-[nav]:hidden flex items-center justify-between">
+    <header class="w-full max-w-3xl lg:max-w-4xl text-sm not-has-[nav]:hidden flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-0">
         <a href="/" class="shrink-0">
             <x-application-logo class="w-auto text-gray-600 dark:text-gray-300" />
         </a>
 
-        @if (Route::has('login'))
-            <nav class="flex items-center gap-4">
-                @auth
-                    <a href="{{ url('/dashboard') }}"
-                        class="px-5 py-1.5 border text-[#1b1b18] dark:text-[#EDEDEC] border-[#19140035] dark:border-[#3E3E3A] hover:border-[#1915014a] dark:hover:border-[#62605b] rounded-sm leading-normal">
-                        Dashboard
-                    </a>
-                @else
-                    <a href="{{ route('login') }}"
-                        class="relative px-5 py-1.5 border text-[#1b1b18] dark:text-[#EDEDEC] border-[#19140035] dark:border-[#3E3E3A] hover:border-[#1915014a] dark:hover:border-[#62605b] rounded-sm leading-normal">
-                        <img src="{{ asset('images/admin.png') }}" alt="admin" class="absolute h-5 -left-0.5 -top-3.5">
-                        Se Connecter
-                    </a>
+        <nav class="hidden md:flex justify-center lg:justify-end gap-4 w-full max-w-3xl lg:max-w-4xl ">
+            <x-nav-link href="#pourquoi" :active="request()->is('pourquoi')" class="text-sm !py-2 !md:text-base">
+                Pourquoi la PAC ?
+            </x-nav-link>
 
-                @endauth
-            </nav>
-        @endif
+            <x-nav-link href="#parcours" :active="request()->is('parcours')" class="text-sm !py-2 !md:text-base">
+                Notre parcours
+            </x-nav-link>
+
+            <x-nav-link href="#avis" :active="request()->is('avis')" class="text-sm !py-2 !md:text-base">
+                Avis clients
+            </x-nav-link>
+
+            <x-nav-link href="#solutions" :active="request()->is('solutions')" class="text-sm !py-2 !md:text-base">
+                Solutions logement
+            </x-nav-link>
+
+            <x-nav-link href="#faq" :active="request()->is('faq')" class="text-sm !py-2 !md:text-base">
+                FAQ
+            </x-nav-link>
+
+            <x-nav-link href="#eligibilite" :active="request()->is('eligibilite')" class="text-sm !py-2 !md:text-base">
+                Test d’éligibilité
+            </x-nav-link>
+        </nav>
+        
     </header>
-
-    <nav class="hidden md:flex justify-end gap-4 w-full max-w-3xl lg:max-w-4xl mb-2 border-b border-gray-200/5ß">
-        <x-nav-link href="#pourquoi" :active="request()->is('pourquoi')" class="text-sm !md:text-base">
-            Pourquoi la PAC ?
-        </x-nav-link>
-
-        <x-nav-link href="#parcours" :active="request()->is('parcours')" class="text-sm !md:text-base">
-            Notre parcours
-        </x-nav-link>
-
-        <x-nav-link href="#avis" :active="request()->is('avis')" class="text-sm !md:text-base">
-            Avis clients
-        </x-nav-link>
-
-        <x-nav-link href="#solutions" :active="request()->is('solutions')" class="text-sm !md:text-base">
-            Solutions logement
-        </x-nav-link>
-
-        <x-nav-link href="#faq" :active="request()->is('faq')" class="text-sm !md:text-base">
-            FAQ
-        </x-nav-link>
-
-        <x-nav-link href="#eligibilite" :active="request()->is('eligibilite')" class="text-sm !md:text-base">
-            Test d’éligibilité
-        </x-nav-link>
-    </nav>
-
-
 
     <main class="flex w-full flex-col gap-4 sm:gap-12 md:max-w-3xl lg:max-w-4xl">
 

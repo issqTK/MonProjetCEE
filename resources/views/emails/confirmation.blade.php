@@ -2,11 +2,11 @@
 
 {{-- Logo --}}
 <div style="text-align: center;">
-    <img src="{{ asset('images/LOGO.png') }}" alt="Mon Projet CEE" style="display:block; margin: 0 auto; width:280px;">
+    <img src="{{ asset('images/LOGO.png') }}" alt="Mon Projet CEE" style="display:block; margin: 0 auto; width:210px;">
 </div>
 
 {{-- SECTION 1 --}}
-<h2 style="font-size: 22px; color: darkslategrey; text-align: center; margin-top: 28px; margin-bottom: 28px;">
+<h2 style="font-size: 20px; color: darkslategrey; text-align: center; margin-top: 28px; margin-bottom: 32px;">
     📞 Récapitulatif de notre échange
 </h2>
 
@@ -32,15 +32,15 @@
 
 {{-- SECTION 3 --}}
 <h2 style="font-size: 20px; color: darkslategrey; margin-top: 0; margin-bottom: 10px;">
-    <span style="font-size: 25px!important">📝</span> Étape suivante : constitution de dossier
+    <span style="font-size: 22px!important">📝</span> Étape suivante : constitution de dossier
 </h2>
 
 <p style="margin: 0 0 30px 0;">
-    Pour valider votre demande, nous avons besoin de votre dernier avis d’imposition complet (au format PDF, photo ou scan lisible).
+    Pour valider votre demande, nous avons besoin de votre dernier avis d’imposition, votre pièce d’identité et votre taxe foncière (au format PDF).
 </p>
 
 <div style="padding:12px; background-color:#E0FFF2; border-radius:5px; margin-bottom: 30px;">
-    <span style="font-size: 29px!important">🔒</span> Vos données sont traitées de manière confidentielle et ne sont jamais partagées. Le document sert uniquement à vérifier votre éligibilité.
+    <span style="font-size: 20px!important">🔒</span> Vos données sont traitées de manière confidentielle et ne sont jamais partagées. Le document sert uniquement à vérifier votre éligibilité.
 </div>
 
 <p style="margin: 0 0 30px 0;">
